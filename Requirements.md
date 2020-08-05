@@ -4,3 +4,6 @@ Make sure that you meet the following requirements:
 - [x] Internet Card installed
 - [x] Network Card installed
 - [x] Tier 3 GPU installed
+
+You meet all the requirements? <br>
+Go ahead and install it! There is a tutorial on how to do it [here](https://github.com/Agent-Husky/OC-Smart-Home/wiki/How-to-install).
