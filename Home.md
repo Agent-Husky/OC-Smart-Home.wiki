@@ -7,5 +7,5 @@
 [How to install](https://github.com/Agent-Husky/OC-Smart-Home/wiki/How-to-install) <br>
 [Tips and Tricks](https://github.com/Agent-Husky/OpenComputers/blob/master/README.md#tips-and-tricks) <br>
 [Fixes and Bugs](https://github.com/Agent-Husky/OpenComputers/blob/master/README.md#fixes-and-bugs) <br>
-[Problems?](https://github.com/Agent-Husky/OpenComputers/blob/master/README.md#problems) <br>
+[Problems?](https://github.com/Agent-Husky/OC-Smart-Home/wiki/Problems%3F) <br>
 [Updates](https://github.com/Agent-Husky/OC-Smart-Home/blob/publish-code/Changelog.md)
