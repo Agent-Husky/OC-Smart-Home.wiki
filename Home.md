@@ -1,4 +1,4 @@
-![alt text](https://cdn.ttgtmedia.com/rms/onlineImages/iota-smart_home.jpg)
+[![Program Showcase](https://i.ytimg.com/vi/8IycdrAkHE8/maxresdefault.jpg)](https://www.youtube.com/watch?v=8IycdrAkHE8&t)
 # Welcome to the OC Smart Home wiki!
 
 ### Here you can find the documentation about how to install and edit this program. <br> <br>
