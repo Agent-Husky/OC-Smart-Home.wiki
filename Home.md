@@ -5,6 +5,6 @@
 
 [Supported languages](https://github.com/Agent-Husky/OC-Smart-Home/wiki/Supported-languages) <br>
 [How to install](https://github.com/Agent-Husky/OC-Smart-Home/wiki/How-to-install) <br>
-[Tips and Tricks](https://github.com/Agent-Husky/OpenComputers/blob/master/README.md#tips-and-tricks) <br>
+[Tips and Tricks](https://github.com/Agent-Husky/OpenComputers/tree/publish-code/README.md#tips-and-tricks) <br>
 [Problems?](https://github.com/Agent-Husky/OC-Smart-Home/wiki/Problems%3F) <br>
 [Updates](https://github.com/Agent-Husky/OC-Smart-Home/blob/publish-code/Changelog.md)
