@@ -6,5 +6,6 @@ A tutorial on how to do it can be found [here](https://github.com/Agent-Husky/OC
 You want to add your own custom color to multiple buttons?
 Just add a variable like this:
 > Green = 0x33DB00
+
 The variable will be easier to remember than the color code and you can change my colors this way aswell.
 Just take a look in the [color table](https://ocdoc.cil.li/_media/api:oc-256-color.png?w=768&tok=c72b34) from OpenComputers to find out the code of your favorite color
