@@ -1,5 +1,5 @@
-# Contents
-[Home](https://github.com/Agent-Husky/OC-Smart-Home/wiki) <br> 
+# [Home](https://github.com/Agent-Husky/OC-Smart-Home/wiki) <br>
+# Contents 
 [How to install](https://github.com/Agent-Husky/OC-Smart-Home/wiki/How-to-install) <br>
 [Requirements](https://github.com/Agent-Husky/OC-Smart-Home/wiki/Requirements) <br>
 [Supported languages](https://github.com/Agent-Husky/OC-Smart-Home/wiki/Supported-languages) <br>
