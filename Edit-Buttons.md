@@ -1,7 +1,7 @@
 # Edit Buttons
 #### If you want to change the displayed text, the position or the color of the button you can edit it by following these instructions.
 1. type `edit ...`
-2. go to `...`
+2. look for the button you want to edit
 3. edit the button variables as listed [below](https://github.com/Agent-Husky/OC-Smart-Home/wiki/Edit-Buttons#normal-buttons)
 4. hit ctrl+s and ctrl+w
 
