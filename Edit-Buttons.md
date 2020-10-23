@@ -4,6 +4,7 @@
 2. Look for the button you want to edit
 3. Edit the button variables as listed [below](https://github.com/Agent-Husky/OC-Smart-Home/wiki/Edit-Buttons#normal-buttons)
 4. Hit ctrl+s and ctrl+w
+<br>
 
 ## Normal Buttons
 
@@ -41,6 +42,7 @@
 | stateopensentence| the sentence your screen will print out <br> if that door is currently opened <br> (has to include the question) |
 | stateclosesentence| the sentence your screen will print out <br> if that door is currently closed <br> (has to include the question) |
 | color          | [color](https://github.com/Agent-Husky/OC-Smart-Home/wiki/Edit-Buttons#opencomputers-color-table) in that the button will be displayed in |
+<br>
 
 ## OpenComputers Color Table
 
