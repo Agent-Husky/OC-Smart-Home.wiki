@@ -1,4 +1,11 @@
-# Normal Buttons
+# Edit Buttons
+#### If you want to change the displayed text, the position or the color of the button you can edit it by following these instructions.
+1. type `edit ...`
+2. go to `...`
+3. edit the button variables as listed [below](https://github.com/Agent-Husky/OC-Smart-Home/wiki/Edit-Buttons#normal-buttons)
+4. hit ctrl+s and ctrl+w
+
+## Normal Buttons
 
 >button.setTable(name, func, miny, minx, maxy, maxx, color)
 
@@ -9,7 +16,7 @@
 | miny till maxx | coordinates of the Button      |
 | color          | [color](https://ocdoc.cil.li/_media/api:oc-256-color.png?w=768&tok=c72b34) in that the button will be displayed in      |
 
-# Lightbuttons
+## Lightbuttons
 
 >lightbutton.setTable(name,  func,  miny,  minx,  maxy,  maxx,  stateonsentence,  stateoffsentence,  color)
 
@@ -22,7 +29,7 @@
 | stateoffsentence| the sentence your screen will print out <br> if that light is currently off <br> (has to include the question) |
 | color          | [color](https://ocdoc.cil.li/_media/api:oc-256-color.png?w=768&tok=c72b34) in that the button will be displayed in      |
 
-# Doorbuttons
+## Doorbuttons
 
 >doorbutton.setTable(name,  door,  miny,  minx,  maxy,  maxx,  stateopensentence,  stateclosesentence,  color)
 
