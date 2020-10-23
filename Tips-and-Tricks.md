@@ -7,5 +7,5 @@ You want to add your own custom color to multiple buttons easily? <br>
 Just add a variable like this and use it instead of the color code:
 > Green = 0x33DB00
 
-The variable will be easier to remember than the color code and you can change my colors this way aswell. <br>
+The variable will be easier to remember than the color code and you can change my predefined colors this way aswell. <br>
 Just take a look in the [color table](https://ocdoc.cil.li/_media/api:oc-256-color.png?w=768&tok=c72b34) from OpenComputers to find out the code of your favorite color
