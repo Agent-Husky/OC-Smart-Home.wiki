@@ -41,3 +41,7 @@
 | stateopensentence| the sentence your screen will print out <br> if that door is currently opened <br> (has to include the question) |
 | stateclosesentence| the sentence your screen will print out <br> if that door is currently closed <br> (has to include the question) |
 | color          | [color](https://github.com/Agent-Husky/OC-Smart-Home/blob/publish-code/.github/pictures/OC%20color%20Table.png) in that the button will be displayed in |
+
+## OpenComputers Color Table
+
+![color table](https://github.com/Agent-Husky/OC-Smart-Home/blob/publish-code/.github/pictures/OC%20color%20Table.png)
