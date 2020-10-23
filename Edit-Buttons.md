@@ -44,4 +44,4 @@
 
 ## OpenComputers Color Table
 
-![color table](https://github.com/Agent-Husky/OC-Smart-Home/blob/publish-code/.github/pictures/OC%20color%20Table.png)
+[![color table](https://github.com/Agent-Husky/OC-Smart-Home/blob/publish-code/.github/pictures/OC%20color%20Table.png)](https://github.com/Agent-Husky/OC-Smart-Home/blob/publish-code/.github/pictures/OC%20color%20Table.png)
