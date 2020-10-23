@@ -1,5 +1,7 @@
 # Normal Buttons
-![Normal Buttons](https://github.com/Agent-Husky/OC-Smart-Home/blob/publish-code/.github/pictures/Button.setTable.jpg) <br>
+
+>button.setTable(name, func, miny, minx, maxy, maxx, color)
+
 | variable       | function     | 
 | -------------- | ------------- | 
 | name           | the displayed Text | 
@@ -8,17 +10,22 @@
 | color          | [color](https://ocdoc.cil.li/_media/api:oc-256-color.png?w=768&tok=c72b34) in that the button will be displayed in      |
 
 # Lightbuttons
-![Lightbuttons](https://github.com/Agent-Husky/OC-Smart-Home/blob/publish-code/.github/pictures/lightbutton.setTable.jpg)
+
+>lightbutton.setTable(name,  func,  miny,  minx,  maxy,  maxx,  stateonsentence,  stateoffsentence,  color)
+
 | variable       | function     | 
 | -------------- | ------------- | 
 | name           | the displayed Text | 
-| room           | the message your server recieves <br> (has to be the same on both) |
+| func           | the message your server recieves <br> (has to be the same on both) |
 | miny till maxx | coordinates of the Button |
 | stateonsentence| the sentence your screen will print out <br> if that light is currently on <br> (has to include the question) |
 | stateoffsentence| the sentence your screen will print out <br> if that light is currently off <br> (has to include the question) |
+| color          | [color](https://ocdoc.cil.li/_media/api:oc-256-color.png?w=768&tok=c72b34) in that the button will be displayed in      |
 
 # Doorbuttons
-![Doorbuttons](https://github.com/Agent-Husky/OC-Smart-Home/blob/publish-code/.github/pictures/doorbutton.setTable.jpg)
+
+>doorbutton.setTable(name,  door,  miny,  minx,  maxy,  maxx,  stateopensentence,  stateclosesentence,  color)
+
 | variable       | function     | 
 | -------------- | ------------- | 
 | name           | the displayed Text | 
