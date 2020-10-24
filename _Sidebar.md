@@ -3,7 +3,7 @@
 [How to install](https://github.com/Agent-Husky/OC-Smart-Home/wiki/How-to-install) <br>
 [Requirements](https://github.com/Agent-Husky/OC-Smart-Home/wiki/Requirements) <br>
 [Supported languages](https://github.com/Agent-Husky/OC-Smart-Home/wiki/Supported-languages) <br>
-### [Configuration]()
+### [Configuration](https://github.com/Agent-Husky/OC-Smart-Home/wiki/Configuration)
 - [Edit Buttons](https://github.com/Agent-Husky/OC-Smart-Home/wiki/Edit-Buttons) <br>
 
 [Tips and Tricks](https://github.com/Agent-Husky/OC-Smart-Home/wiki/Tips-and-Tricks) <br>
