@@ -3,6 +3,6 @@ Then run the installer by typing in the following command:
 >pastebin run 4H2wWWEY
 
 <br>
-PS: Note that if you are using Tablets, the colors wont be as good as with the Remote Console (Tier 3 Tablets use Tier 2 Screens) connected to Servers and you will need to use Wireless Network Cards in your Tablets and your Main Server.
+PS: Note that this program currently only supports tier 3 screens. Therefore you can only use remote consoles for remote access.
 <br>
 <br>
