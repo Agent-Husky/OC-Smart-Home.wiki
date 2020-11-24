@@ -1,5 +1,5 @@
 If you want to install this program in your Minecraft world, make sure that you meet the [Requirements](https://github.com/Agent-Husky/OC-Smart-Home/wiki/Requirements). <br>
-Then run the installer by typing in the following command and follow the instructions:
+Then run the installer by typing in the following command:
 >pastebin run 4H2wWWEY
 
 <br>
