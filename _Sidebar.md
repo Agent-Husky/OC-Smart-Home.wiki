@@ -8,7 +8,7 @@
 
 [Tips and Tricks](https://github.com/Agent-Husky/OC-Smart-Home/wiki/Tips-and-Tricks) <br>
 [Problems?](https://github.com/Agent-Husky/OC-Smart-Home/wiki/Problems%3F) <br>
-[Changelog](https://github.com/Agent-Husky/OC-Smart-Home/wiki/Changelog)
+[Changelog](https://github.com/Agent-Husky/OC-Smart-Home/wiki/Changelog) <br>
 [Pictures](https://github.com/Agent-Husky/OC-Smart-Home/wiki/Pictures)
 
 
