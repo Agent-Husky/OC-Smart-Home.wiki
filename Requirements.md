@@ -3,7 +3,7 @@ Make sure that you meet the following requirements:
 - [x] OpenOS installed on a Hard drive
 - [x] Internet Card installed
 - [x] Network/Wireless Network Card installed
-- [x] Tier 3 GPU installed
+- [x] Tier 3 Screen and GPU installed
 
 You meet all the requirements? <br>
 Go ahead and install it! There is a tutorial on how to do it [here](https://github.com/Agent-Husky/OC-Smart-Home/wiki/How-to-install).
