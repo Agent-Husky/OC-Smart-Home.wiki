@@ -1,6 +1,27 @@
+# Edit Text fields
+#### If you want to change the displayed text, the position or the color of the text field you can edit it by following these instructions.
+1. Type `edit /home/Screen.lua`
+2. Look for the text field (button.draw) you want to edit
+3. Edit the text field variables as listed below
+4. Hit ctrl+s and ctrl+w
+<br>
+
+>button.draw(miny, minx, maxy, maxx, text, color, text2)
+
+| variable       | function     | 
+| -------------- | ------------- | 
+| miny till maxx | coordinates of the Button | 
+| text           | the displayed message |
+| color          | [color](https://github.com/Agent-Husky/OC-Smart-Home/wiki/Edit-Buttons#opencomputers-color-table) in that the button will be displayed in |
+| text2          | the message displayed in the second line <br> (can be left empty) |
+
+<br>
+<br>
+<br>
+
 # Edit Buttons
 #### If you want to change the displayed text, the position or the color of the button you can edit it by following these instructions.
-1. Type `edit ...`
+1. Type `edit /home/Screen.lua`
 2. Look for the button you want to edit
 3. Edit the button variables as listed [below](https://github.com/Agent-Husky/OC-Smart-Home/wiki/Edit-Buttons#normal-buttons)
 4. Hit ctrl+s and ctrl+w
