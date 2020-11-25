@@ -1,3 +1,14 @@
+# Edit the Networking Port
+#### If you want to edit the communication port you can edit it by following these instructions.
+1. Type `edit /home/Screen.lua`
+2. Look for the variable called "Port"
+3. Edit the number that is assigned to that Variable like "Port = 4"
+4. Hit ctrl+s and ctrl+w
+
+<br>
+<br>
+<br>
+
 # Edit Text fields
 #### If you want to change the displayed text, the position or the color of the text field you can edit it by following these instructions.
 1. Type `edit /home/Screen.lua`
