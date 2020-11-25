@@ -6,7 +6,7 @@
 ### [Configuration](https://github.com/Agent-Husky/OC-Smart-Home/wiki/Configuration)
 - [Screen](https://github.com/Agent-Husky/OC-Smart-Home/wiki/Configuration-of-Screen.lua) <br>
 - [Server]() <br>
-- [Codepad]() <br>
+- [Codepad](https://github.com/Agent-Husky/OC-Smart-Home/wiki/Configuration-of-Codepad.lua) <br>
 
 [Tips and Tricks](https://github.com/Agent-Husky/OC-Smart-Home/wiki/Tips-and-Tricks) <br>
 [Problems?](https://github.com/Agent-Husky/OC-Smart-Home/wiki/Problems%3F) <br>
