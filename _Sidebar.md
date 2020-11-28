@@ -5,7 +5,7 @@
 [Supported languages](https://github.com/Agent-Husky/OC-Smart-Home/wiki/Supported-languages) <br>
 ### [Configuration](https://github.com/Agent-Husky/OC-Smart-Home/wiki/Configuration)
 - [Screen](https://github.com/Agent-Husky/OC-Smart-Home/wiki/Configuration-of-Screen.lua) <br>
-- [Server]() <br>
+- [Server](https://github.com/Agent-Husky/OC-Smart-Home/wiki/Configuration-of-Server.lua) <br>
 - [Codepad](https://github.com/Agent-Husky/OC-Smart-Home/wiki/Configuration-of-Codepad.lua) <br>
 
 [Tips and Tricks](https://github.com/Agent-Husky/OC-Smart-Home/wiki/Tips-and-Tricks) <br>
