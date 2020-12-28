@@ -4,6 +4,7 @@ Make sure that you meet the following requirements:
 - [x] OpenOS installed on a Hard drive
 - [x] Internet Card installed
 - [x] Network/Wireless Network Card installed
+- [x] Server has a Redstone card installed or a Redstone IO Block attached
 - [x] Tier 3 Screen and GPU installed
 
 You meet all the requirements? <br>
