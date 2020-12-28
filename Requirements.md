@@ -1,5 +1,6 @@
 #### You want to run this Program in your Minecraft world?
 Make sure that you meet the following requirements:
+- [x] The mods OpenComputers and ProjectRed are installed
 - [x] OpenOS installed on a Hard drive
 - [x] Internet Card installed
 - [x] Network/Wireless Network Card installed
